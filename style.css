@@ -1,18 +1,110 @@
 
-section {
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin: 20px 0;
+    color: #ffffff;
+}
+
+.hero h1 span {
+    color: #3995ff;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto 25px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.primary-btn {
+    background: #237bea;
+    color: white;
+}
+
+.secondary-btn {
+    border: 1px solid #31557d;
+    color: #a9ceff;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 15px;
+}
+
+.feature-card,
+.command {
     background: #111e32;
     border: 1px solid #203956;
     border-radius: 10px;
-    padding: 20px;
-    margin-top: 20px;
+    padding: 18px;
+    margin-top: 15px;
 }
 
-.tag {
-    display: inline-block;
-    background: #15345b;
+.feature-card h3 {
     color: #72b5ff;
-    padding: 5px 12px;
-    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.command code {
+    color: #72b5ff;
+    font-size: 15px;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #3995ff;
+    text-decoration: none;
+}
+
+.community {
+    text-align: center;
+}
+
+.small-text {
     font-size: 12px;
-    margin-top: 8px;
+    margin-top: 12px;
+}
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: #72b5ff;
+    text-decoration: none;
+}
+
+.copyright {
+    font-size: 12px;
+    margin-top: 20px;
 }
